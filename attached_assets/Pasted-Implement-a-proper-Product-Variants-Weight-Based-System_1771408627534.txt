@@ -1,0 +1,153 @@
+Implement a proper Product Variants (Weight-Based) System in the Admin Dashboard.
+
+Each product should support multiple weight options (e.g., 0.5g, 4g, 8g), and when weight changes:
+
+Name changes
+
+Price changes
+
+MRP changes
+
+SKU changes
+
+Description changes
+
+Images change
+
+Stock changes
+
+⚠️ Do NOT change UI theme or layout.
+Only implement proper variant logic.
+
+1️⃣ DATABASE STRUCTURE UPDATE
+
+Update product schema to:
+
+Product {
+  id
+  baseTitle
+  category
+  metalType
+  variants: [
+    {
+      weight
+      title
+      price
+      mrp
+      sku
+      stock
+      description
+      images: string[]
+    }
+  ]
+}
+
+
+Each weight = one variant object.
+
+2️⃣ ADMIN DASHBOARD — ADD PRODUCT
+
+In “Add Product” page:
+
+Add a Weight Variants Section
+
+Admin can:
+
+✔ Add multiple weights
+✔ Set price per weight
+✔ Set MRP per weight
+✔ Set SKU per weight
+✔ Upload separate images per weight
+✔ Add separate description per weight
+✔ Set stock per weight
+
+Include:
+
+➕ Add Variant button
+🗑 Delete Variant option
+
+3️⃣ EDIT PRODUCT PAGE
+
+Admin must be able to:
+
+Edit each variant individually
+
+Reorder variant images
+
+Delete variant images
+
+Update price/stock per variant
+
+4️⃣ FRONTEND PRODUCT PAGE LOGIC
+
+When user selects weight:
+
+Update product title dynamically
+
+Update price
+
+Update MRP
+
+Update SKU
+
+Update description
+
+Update images gallery
+
+Update stock status
+
+All without page reload.
+
+5️⃣ CART LOGIC UPDATE
+
+When adding to cart:
+
+Save selected variant ID
+
+Save weight
+
+Save price of that variant
+
+Prevent mixing wrong variant data
+
+6️⃣ ADMIN ORDERS
+
+Order details must show:
+
+Product name
+
+Selected weight
+
+Variant SKU
+
+Variant price
+
+7️⃣ MOBILE RESPONSIVENESS
+
+Ensure:
+
+Weight selector responsive
+
+No layout break
+
+Smooth switching animation
+
+8️⃣ CONSTRAINTS
+
+❌ Do not duplicate products for each weight
+❌ Do not break current design
+❌ Do not change theme
+
+✅ Use proper variant architecture
+✅ Fully dynamic switching
+✅ Clean admin UX
+
+✅ FINAL RESULT
+
+Admin can create:
+
+1 Product
+→ Multiple weights
+→ Fully independent data per weight
+
+Frontend behaves like premium e-commerce (MMTC-PAMP style).

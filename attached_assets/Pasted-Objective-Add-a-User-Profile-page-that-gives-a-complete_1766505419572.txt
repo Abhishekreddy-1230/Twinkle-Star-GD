@@ -1,0 +1,144 @@
+Objective:
+Add a User Profile page that gives a complete overview of the user’s activity, styled in the same luxury, premium TwinkleStar theme.
+
+⚠️ Do NOT change existing theme, layout, fonts, colors, or branding.
+
+1️⃣ Profile Page (New Page)
+
+Route:
+/profile
+
+Purpose:
+Provide a clean, elegant dashboard-style overview of the logged-in user.
+
+2️⃣ Profile Page Structure
+
+Top Section — User Overview
+
+User avatar (initial or profile image)
+
+User name
+
+Email
+
+Small status badge (Active account)
+
+Edit Profile button (optional / future-ready)
+
+Stats / Summary Section
+Display elegant stat cards:
+
+Total Orders
+
+Pending Orders
+
+Confirmed Orders
+
+Total Amount Spent
+
+Last Order Date
+
+Each stat card:
+
+Minimal
+
+Silver accent
+
+Smooth hover / reveal animation
+
+Quick Actions Section
+Provide shortcuts:
+
+View Orders
+
+Track Pending Orders
+
+Edit Address
+
+Logout
+
+Styled as premium action cards or buttons.
+
+Recent Orders Preview
+
+Show last 2–3 orders
+
+Order ID
+
+Date
+
+Amount
+
+Status badge
+
+“View All Orders” CTA
+
+Saved Details Section
+
+Shipping address summary
+
+Contact details
+
+Option to edit/update
+
+3️⃣ Dynamic Behavior
+
+Profile page must load real user data
+
+All values pulled from backend:
+
+Orders
+
+Address
+
+User info
+
+Updates reflect immediately after changes (orders placed, admin confirmations).
+
+4️⃣ UX & Animations
+
+Smooth section fade-in / slide-up animations
+
+Subtle hover interactions
+
+Fully responsive
+
+Keyboard accessible
+
+Respect prefers-reduced-motion
+
+5️⃣ Access Rules
+
+Only accessible to logged-in users
+
+Redirect guests to Login
+
+Do not ask logged-in users to login again
+
+6️⃣ Admin Visibility
+
+Admin users see the same Profile page
+
+Admin-specific actions remain only in Admin dashboard
+
+7️⃣ Constraints
+
+❌ No redesign
+
+❌ No new colors or fonts
+
+❌ No layout changes to other pages
+
+✅ Only add Profile page
+
+✅ Must feel premium, calm, and elegant
+
+✅ Final Outcome
+
+Professional, luxury profile dashboard
+
+Clear user overview
+
+Seamless integration with orders & checkout
+
+Matches TwinkleStar brand perfectly

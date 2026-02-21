@@ -1,0 +1,67 @@
+Add two admin management sections to the existing Admin Dashboard — Testimonials (What Our Customers Say) and Best Sellers — with full CRUD and immediate site reflection. Do not change any existing site styling, layout or theme; only add the functional admin panels and API hooks so the Home page pulls data dynamically.
+
+Requirements (short & precise):
+
+Admin → Testimonials
+
+Page: /admin/testimonials
+
+UI: list of testimonials (avatar, name, city, rating, excerpt, product reference, visible flag, createdAt).
+
+Actions: Create, Edit, Delete, Toggle Visible/Hidden, Mark Featured.
+
+Form fields: name, city, rating(1-5), quote, avatar (url/upload), type (text|video), productId (optional), featured (bool).
+
+API:
+
+GET /api/testimonials (admin: paginated)
+
+POST /api/admin/testimonials
+
+PUT /api/admin/testimonials/:id
+
+DELETE /api/admin/testimonials/:id
+
+Behavior: Changes must reflect on homepage carousel immediately (cache invalidate / live fetch). Keep same visual card format on frontend.
+
+Admin → Best Sellers
+
+Page: /admin/best-sellers
+
+UI: a sortable list/grid referencing existing products. Each row: product thumbnail, name, SKU, current price, featured order position, toggle active.
+
+Actions: Add product to Best Sellers (select from product catalog), Remove, Reorder (drag-and-drop to set display order), Toggle visibility.
+
+API:
+
+GET /api/best-sellers
+
+POST /api/admin/best-sellers (body: { productId, position, active })
+
+PUT /api/admin/best-sellers/:id (update position/active)
+
+DELETE /api/admin/best-sellers/:id
+
+Behavior: Home page Best Sellers section must read from GET /api/best-sellers and display in the admin-specified order and visibility immediately.
+
+General constraints
+
+Do not change any site styling, fonts, colors, or layout — admin UI should visually match existing admin theme (dark, silver/gold accents).
+
+All admin endpoints must be protected by existing admin auth.
+
+Frontend must gracefully handle empty states (“No testimonials yet”, “No best sellers selected”).
+
+Provide inline validation on forms and friendly error messages.
+
+Provide simple audit log entry for create/update/delete (who, what, when) for both sections.
+
+Deliverables
+
+Admin pages added (/admin/testimonials, /admin/best-sellers) and wired to DB/API.
+
+Frontend Home page reads testimonials and best-sellers from the new APIs (no hardcoded content).
+
+Short notes.md listing new routes and how to use admin panels.
+
+Important: Only add functionality — keep the homepage visuals, layout and all current components exactly as they are. Changes must be purely data-driven and match the existing TwinkleStar look.

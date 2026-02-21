@@ -1,0 +1,110 @@
+Objective:
+Fix all remaining routing issues and background/image rendering issues in the Collections and Product sections.
+
+⚠️ STRICT RULE:
+Do NOT change UI design, layout, fonts, colors, or theme.
+Only fix broken routes, missing images, and rendering logic.
+
+1️⃣ Fix Collection Card Routes
+
+Ensure each Collection card (Gold Jewellery, Diamond Solitaires, Gold Coins, Silver Articles) routes correctly.
+
+Clicking a collection must:
+
+Navigate to the correct collection page
+
+Load filtered products belonging only to that collection
+
+Fix any broken, undefined, or mismatched routes.
+
+Ensure URLs are clean and consistent (slug-based if used).
+
+2️⃣ Fix Background Image Issues (Collections & Products)
+
+Collection cards currently show missing / black / empty background images.
+
+Fix background image loading so:
+
+Each collection card shows its assigned image
+
+Product cards show correct thumbnail images
+
+Ensure:
+
+Correct image paths
+
+Proper fallback image if asset missing
+
+No broken image icons
+
+Background images must scale correctly (cover, center aligned).
+
+3️⃣ Fix Product Card Image Rendering
+
+Product cards in collections/products view:
+
+Must show correct product image
+
+Must not show blank / broken placeholders
+
+Ensure images load dynamically from product data.
+
+Fix incorrect media index usage (primary image selection).
+
+4️⃣ Fix Route ↔ Data Mapping
+
+Ensure consistency between:
+
+Collection slug
+
+Product category
+
+Admin-defined collection mapping
+
+Products must appear only in their correct collections.
+
+Remove any hardcoded collection logic.
+
+5️⃣ Fix Scroll & Navigation Issues
+
+When navigating between collections/products:
+
+Page must start from top
+
+Back button behavior should work correctly.
+
+6️⃣ Final QA for Collections & Products
+
+Check:
+
+Console errors
+
+Network errors
+
+404 routes
+
+Missing images
+
+Fix any additional minor bugs found in these sections.
+
+Constraints
+
+❌ No redesign
+
+❌ No theme changes
+
+❌ No animation changes
+
+✅ Only functional fixes
+
+✅ Final Outcome
+
+All collection routes work correctly
+
+Background images render properly
+
+Product images load correctly
+
+No broken links or blank cards
+
+Collections & Products pages feel stable and polished

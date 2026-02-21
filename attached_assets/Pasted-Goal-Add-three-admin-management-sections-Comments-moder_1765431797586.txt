@@ -1,0 +1,115 @@
+Goal: Add three admin management sections (Comments moderation, Today’s Gold Rate updater, Media manager for products). Do not change the site theme, fonts, layout, or existing UX — only add the requested functionality and match visual styling.
+
+1) Comments / Reviews Moderation (Admin)
+
+UI:
+
+Add Admin → Comments page (or tab). Show a paginated list of all product comments/reviews. Columns: Product (name + thumbnail), Reviewer name, Rating, Excerpt, Date, Status (visible/hidden), Actions (View, Approve/Unapprove, Delete, Hide).
+
+Add product filter & search. Clicking View opens a modal with full comment, IP/date, and a Delete/Hide button.
+
+Keep styling identical to admin (dark/silver/gold accents).
+
+Backend:
+
+New endpoints:
+
+GET /api/admin/comments?page=&limit=&productId=&search= → paginated comments (admin-only).
+
+PUT /api/admin/comments/:id → update status { visible: true/false }.
+
+DELETE /api/admin/comments/:id → delete comment.
+
+Comments table model: id, productId, name, rating, title, comment, visible, createdAt, ip, userAgent.
+
+Behavior:
+
+Deleting removes comment from DB; hiding toggles visible=false and it disappears from product pages.
+
+Log admin actions (who deleted/hidden comment) in an admin-audit log (simple entry).
+
+2) Today's Gold Rate Component (Admin)
+
+UI:
+
+Add Admin → Rates page with a “Today’s Gold Rate” card. Fields: date (read-only set to today), ratePer10g (number), currency (INR), source (text), notes (optional). Add Save / Revert buttons. Keep layout consistent with admin styling.
+
+Frontend:
+
+Landing page component “Today’s Gold Rate” should read from GET /api/rates/latest and display dynamically. When admin updates rate, it should immediately reflect on the public site (cache invalidation or websocket/poll).
+
+Backend:
+
+Endpoints:
+
+GET /api/rates/latest → latest rate object.
+
+POST /api/rates → create new rate (admin). Or PUT /api/rates/:id to update.
+
+Simple DB model: id, date, ratePer10g, currency, source, notes, createdAt.
+
+Optional: store historical rates for audit/display.
+
+Behavior:
+
+After admin saves new rate, public site fetches latest automatically (or admin edit triggers a cache refresh). If real-time needed, emit a websocket event to connected clients (optional).
+
+3) Product Media Manager (Order / Add / Remove / Edit)
+
+UI:
+
+In Admin → Products → Edit Product, add a Media panel showing current product images & videos as sortable thumbnails (drag-and-drop).
+
+Each media item: thumbnail, filename, type (image/video), controls: Move (drag), Replace (upload new), Edit metadata (alt text, caption), Set as Primary (hero), Delete.
+
+Support bulk-upload (drag files into area) and show upload progress. Maintain same look & feel.
+
+Frontend:
+
+On save, send updated ordered array of media URLs + metadata to backend. Reflect changes immediately on product pages (order and primary image). Use skeleton loaders while saving.
+
+Backend:
+
+Endpoints:
+
+POST /api/products/:id/media → upload media (return URL + id + type).
+
+PUT /api/products/:id/media/order → update order { mediaIds: [id1,id2,...] }.
+
+PUT /api/products/:id/media/:mediaId → update metadata (alt, caption, primary flag).
+
+DELETE /api/products/:id/media/:mediaId → delete media.
+
+Media model: id, productId, url, type(image|video), alt, caption, order, isPrimary, createdAt.
+
+Storage: local uploads or cloud (S3). If using local files for now, ensure unique filenames and thumbnail generation for videos/images.
+
+Behavior & Edge Cases:
+
+If primary image/video deleted, auto-assign next media as primary.
+
+Enforce file type & size limits (images jpg/png/webp up to X MB, videos mp4 up to Y MB). Provide user-friendly error messages.
+
+If video is uploaded, generate a small poster thumbnail for the gallery.
+
+Security, Permissions & Misc
+
+All admin endpoints are admin-only. Keep the same auth mechanism as current admin.
+
+Sanitize file uploads and validate file types.
+
+Rate-limited endpoints for comment deletion to avoid misuse.
+
+Keep audit logs for admin actions (who changed rate, who deleted comment, media changes).
+
+Deliverables (what to return)
+
+Updated admin UI pages: Comments, Rates, and enhanced Product Edit → Media panel.
+
+Backend endpoints + DB schema updates.
+
+README notes: how to use new admin pages, where media files store, how to revert rates, and how to moderate comments.
+
+Basic integration tests / manual test plan (create comment, hide/delete; update rate -> reflect on landing; reorder media -> reflect on product page).
+
+Small migration script if DB schema changes are required.

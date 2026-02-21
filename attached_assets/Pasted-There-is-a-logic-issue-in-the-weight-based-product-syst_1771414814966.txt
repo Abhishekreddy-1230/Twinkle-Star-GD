@@ -1,0 +1,112 @@
+There is a logic issue in the weight-based product system.
+
+Currently:
+
+When variants (weights) are added, one of the variants is automatically treated as the default product.
+
+The base product weight and base price are not visible on the Product Details page.
+
+The system is treating variants as the main product instead of keeping the base product separate.
+
+Fix this architecture properly.
+
+Required Behavior:
+
+The Base Product must remain the default product.
+
+Base weight
+
+Base price
+
+Base MRP
+
+Base SKU
+
+Base description
+
+Base images
+These must be shown by default when the product page loads.
+
+Variants (weights) must behave as additional options.
+
+They should override the base product only when selected.
+
+When no variant is selected, the base product data should display.
+
+On the Product Details page:
+
+Show base weight as the default selected weight.
+
+Show base price by default.
+
+Variants should appear under “Select Weight”.
+
+Switching weight should dynamically update:
+
+Price
+
+MRP
+
+SKU
+
+Description
+
+Images
+
+If switching back to base weight, it should restore base data.
+
+In the Admin Dashboard:
+
+Clearly separate:
+Base Product Section
+Variants Section
+
+Base product must not be stored inside variants array.
+
+Variants must only contain additional weight options.
+
+Editing base product should not modify variant entries.
+
+Editing variant should not overwrite base product.
+
+Database Logic:
+
+Base product fields stored at root level.
+
+Variants stored in a separate variants array.
+
+Do not auto-assign first variant as default.
+
+Default selection should always be base product unless explicitly selected by user.
+
+Fix visibility:
+
+Base weight must be displayed in Product Details.
+
+Base weight must appear selected initially.
+
+Variants must not hide base weight.
+
+Do NOT change UI design or theme.
+
+Do NOT remove weight-based feature.
+
+Do NOT request switching modes.
+
+Fix logic cleanly and systematically.
+
+After fixing, verify:
+
+Product loads with base data.
+
+Variants override only when selected.
+
+Admin editing works correctly.
+
+No 500 errors.
+
+No undefined values.
+
+No incorrect default switching.
+
+Stabilize the entire base/variant relationship cleanly.

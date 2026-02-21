@@ -1,0 +1,176 @@
+Extend the checkout & orders system to include an Admin Order Review & Approval flow.
+⚠️ Do NOT change existing UI theme, layout, fonts, or branding.
+
+1️⃣ Order Status Flow (Mandatory)
+
+Implement a clear order lifecycle:
+
+After user completes UPI payment:
+
+Order status = Pending Admin Approval
+
+Payment status = Paid (Unverified)
+
+After admin accepts the order:
+
+Order status = Confirmed
+
+Payment status = Paid
+
+Only after admin confirmation should the order be marked as Confirmed in the user’s Orders page.
+
+2️⃣ Admin Dashboard — Orders Management Section
+
+Create a new admin section:
+
+Route: /admin/orders
+
+Admin should be able to see:
+
+All orders placed by users
+
+Orders sorted by latest first
+
+Status badges:
+
+Pending Approval
+
+Confirmed
+
+Completed
+
+Order List View (Admin):
+
+Order ID
+
+User name
+
+Total amount
+
+Payment method (UPI)
+
+Payment status
+
+Order status
+
+Date & time
+
+Action buttons:
+
+View Details
+
+Accept / Confirm Order
+
+Reject (optional)
+
+3️⃣ Admin Order Details View
+
+When admin clicks View Details, show full order information:
+
+User details:
+
+Full Name
+
+Phone number
+
+Email
+
+Shipping address:
+
+Address
+
+City
+
+State
+
+Pincode
+
+Country
+
+Product details:
+
+Product name
+
+Quantity
+
+Price
+
+Order total
+
+Payment method: UPI
+
+Payment status
+
+Order date & time
+
+4️⃣ Admin Order Actions
+
+Accept / Confirm Order
+
+Updates order status to Confirmed
+
+Updates payment status to Paid
+
+Immediately reflects in User Orders page
+
+Reject Order (Optional)
+
+Marks order as Rejected
+
+Shows rejection status in user orders
+
+5️⃣ User Orders Page Behavior
+
+After checkout:
+
+Order shows as Pending Confirmation
+
+After admin confirms:
+
+Order status updates to Confirmed
+
+User can see:
+
+Order status changes in real time (or on refresh)
+
+Full order details
+
+6️⃣ Backend / API Requirements
+
+Orders must be stored centrally and shared between Admin & User views.
+
+APIs (example):
+
+GET /api/admin/orders
+
+GET /api/orders/user
+
+PUT /api/admin/orders/:id/confirm
+
+PUT /api/admin/orders/:id/reject
+
+Admin-only access enforced for admin routes.
+
+7️⃣ UX & Constraints
+
+No browser alerts.
+
+Use premium confirmation toasts/modals.
+
+Fully responsive.
+
+Keep animations subtle and luxury.
+
+Do NOT redesign existing pages.
+
+✅ Final Outcome
+
+Admin sees all paid orders
+
+Admin reviews & confirms orders
+
+User sees order status update after admin confirmation
+
+Full transparency for both admin and user
+
+Clean, production-ready order flow

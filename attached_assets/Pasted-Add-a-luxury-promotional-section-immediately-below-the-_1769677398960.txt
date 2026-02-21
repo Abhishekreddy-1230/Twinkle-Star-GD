@@ -1,0 +1,133 @@
+Add a luxury promotional section immediately below the main Hero section, inspired by the reference layout — but fully synced with the TwinkleStar brand kit.
+
+⚠️ STRICT RULES
+
+Do NOT change:
+
+Website colors
+
+Fonts
+
+Theme
+
+Overall layout structure
+
+Adapt only the content & UI composition
+
+Remove ALL references to MMTC-PAMP
+
+Do NOT include the lady model image
+
+1️⃣ Section Layout (Same Structure as Reference)
+
+Place a full-width premium banner section with:
+
+🔹 Main Heading (Large & Bold)
+
+INDIA’S PUREST GOLD WITH 999.9+ PURITY
+
+🔹 Sub Text / Description
+
+Globally 100% Certified — LBMA Accredited Gold & Silver
+
+(Optional secondary line in premium tone)
+
+2️⃣ Certification / Trust Line
+
+Add a premium highlighted text below:
+
+Voted as One of India’s Most Trusted Precious Metal Brands
+
+(Styled subtle but elegant)
+
+3️⃣ Coupon Table (Same Layout as Reference)
+
+Create a clean premium table showing:
+
+GOLD (gm)	COUPON	GOLD (gm)	COUPON
+1 gm	PURE200	10 gm	PURE1750
+2 gm	PURE400	20 gm	PURE3000
+5 gm	PURE1000	50 gm	PURE4000
+8 gm	PURE1200	100 gm	PURE7500
+
+⚠️ Keep:
+• Same visual layout
+• Premium card/table look
+• Soft shadows & spacing
+
+4️⃣ Product Visuals (3D Style)
+
+Replace all reference images with:
+
+👉 ONLY the three gold product images provided
+
+Requirements:
+
+Render them as premium 3D-style floating models
+
+Slight depth, soft shadow under each
+
+Subtle shine animation or light reflection
+
+Positioned exactly where product visuals were in reference
+
+❌ Do NOT include:
+
+Lady model
+
+Brand packaging text
+
+MMTC-PAMP branding
+
+5️⃣ CTA Button
+
+Add premium button below table:
+
+BUY NOW
+
+• Same brand button style
+• Smooth hover animation
+
+6️⃣ Animations (Luxury Feel)
+
+Add subtle animations:
+
+Section fade-in on scroll
+
+Table rows slide up softly
+
+3D products float gently (slow loop)
+
+Button glow on hover
+
+⚠️ Keep animations calm & elegant
+
+7️⃣ Responsive Behavior
+
+Desktop: same layout as reference
+
+Mobile:
+
+Stack content vertically
+
+Products slide into a mini carousel
+
+8️⃣ Constraints
+
+❌ No redesign of hero
+❌ No color changes
+❌ No font changes
+❌ No brand mismatch
+
+✅ Must feel native to TwinkleStar
+✅ Premium & elegant
+
+✅ Final Result
+
+A luxury promotional section that:
+
+• Matches reference structure
+• Uses TwinkleStar branding
+• Features 3D gold products
+• Builds trust & conversion
+• Looks handcrafted & premium

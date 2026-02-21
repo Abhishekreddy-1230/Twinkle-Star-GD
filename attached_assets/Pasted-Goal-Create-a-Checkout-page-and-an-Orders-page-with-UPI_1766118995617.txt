@@ -1,0 +1,156 @@
+Goal: Create a Checkout page and an Orders page with UPI-based payment using the provided QR / UPI ID.
+⚠️ Do NOT change existing theme, layout, fonts, colors, or branding. Everything must match the current TwinkleStar luxury design.
+
+1️⃣ Checkout Page (New Page)
+
+Create a fully functional Checkout page.
+
+Checkout flow requirements:
+
+Show order summary:
+
+Products (image, name, quantity, price)
+
+Subtotal
+
+Taxes (if any)
+
+Total payable amount
+
+Show customer details (auto-filled if logged in).
+
+Payment method:
+
+UPI payment ONLY
+
+Display the provided UPI QR code clearly.
+
+Show UPI ID text below QR.
+
+Text: “Scan to pay with any UPI app”
+
+UPI details (use exactly):
+
+UPI ID: ramanimetta1987@oksbi
+
+QR image: use the provided QR asset.
+
+Payment UX:
+
+After user clicks “I have paid” / “Confirm Payment”:
+
+Show a premium confirmation state (loader + success message).
+
+No alerts.
+
+Luxury success animation/toast.
+
+No automatic payment verification required (manual confirmation is acceptable).
+
+2️⃣ Order Creation Logic
+
+When user confirms payment:
+
+Create a new Order record with:
+
+Order ID
+
+User ID
+
+Products
+
+Total amount
+
+Payment method: UPI
+
+Payment status: Paid
+
+Order status: Processing
+
+Date & time
+
+Clear the cart after successful checkout.
+
+Redirect user to Orders page or show “View Orders” CTA.
+
+3️⃣ Orders Page (User Profile)
+
+Create a new Orders page under user profile.
+
+Orders page requirements:
+
+Route: /profile/orders
+
+Show list of all orders placed by the logged-in user.
+
+Each order card should show:
+
+Order ID
+
+Date
+
+Total amount
+
+Payment status (Paid)
+
+Order status (Processing / Completed)
+
+Product thumbnails
+
+Clicking an order opens Order Details view.
+
+Order Details view:
+
+Full product list
+
+Total paid amount
+
+Payment method: UPI
+
+Order status
+
+Order date
+
+4️⃣ Authentication Rules
+
+Only logged-in users can access Checkout.
+
+If user is not logged in, redirect to Login.
+
+If user is logged in, do NOT ask to login again during checkout.
+
+5️⃣ Admin Visibility (Optional but Recommended)
+
+Orders should be visible in Admin Dashboard:
+
+View all orders
+
+View payment status
+
+Update order status (Processing → Completed)
+
+6️⃣ UX & Constraints
+
+No browser alerts.
+
+Use premium modals / toasts / confirmations only.
+
+Fully responsive.
+
+Scroll starts from top on page load.
+
+Keep animations subtle and luxury.
+
+Do NOT modify existing cart, product, or profile UI styles.
+
+✅ Final Outcome
+
+Working Checkout page with UPI QR payment.
+
+Orders are created after payment confirmation.
+
+Orders visible in user profile.
+
+Cart clears after checkout.
+
+Smooth, premium, production-ready flow.

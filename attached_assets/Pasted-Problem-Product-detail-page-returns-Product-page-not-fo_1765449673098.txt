@@ -1,0 +1,59 @@
+Problem: Product detail page returns “Product page not found” (404). Restore the product view page to its previous working behavior and UI without changing design or layout.
+
+Objective: Find the regression causing 404s and restore the product detail view so it loads the product by slug/ID and shows the same UI as before (images, description, price, offers, reviews, add-to-cart). Keep theme, layout and animation exactly as before.
+
+What to do (in order):
+
+Reproduce the error: open a product link (from Products grid) and note the URL and any console / network errors. Capture failing request(s).
+
+Check routing:
+
+Verify client route exists (e.g. /products/:slug or /product/:id) and matches links generated in product lists.
+
+If using SPA router (React Router / Next.js / Remix / Vite), ensure route file/component for product detail exists and is registered.
+
+Check link generation:
+
+Ensure product cards generate links with the correct path and slug/ID (no extra encoding or missing slugs).
+
+If slugs changed (e.g. Twinkle Star → TwinkleStar), ensure slugs were re-generated or mapping still works.
+
+Check API/backend:
+
+Confirm GET /api/products/:slug (or GET /api/products/:id) returns 200 with product JSON for the slug used in the URL.
+
+If API returns 404, inspect DB for product record and slug field; restore or map slug if missing.
+
+Check client data fetching:
+
+Ensure the product page component reads the route param and calls the correct API endpoint with that param.
+
+Add defensive logic: if product not found, show a friendly fallback with link back to Products, and log details.
+
+Fix cause and restore UI:
+
+If route mismatch: update routes or link generation so they match.
+
+If slug missing in DB: regenerate slug from product name or fallback to id.
+
+If fetch code broken (typo, renamed field): fix mapping and restore the original render logic for product details (images gallery, price breakdown, offers, reviews, add-to-cart).
+
+Quick fixes to add (keep UI same):
+
+If product images/videos failing, use the first available image as fallback so page still renders.
+
+If reviews endpoint changed, gracefully degrade (show “No reviews yet”).
+
+Tests after fix:
+
+Open 5 random product links from Products page — each should load the product detail view with correct data and 200 responses.
+
+Verify Add to Cart works, and Checkout still triggers login modal.
+
+Verify deep links (paste product URL directly in browser) load correctly.
+
+Deliverables:
+
+Commit/PR with the small fixes and a short note: files changed and reason.
+
+Short notes.md showing one example working product URL and which bug was fixed.

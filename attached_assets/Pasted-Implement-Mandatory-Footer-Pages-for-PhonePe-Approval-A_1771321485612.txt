@@ -1,0 +1,171 @@
+Implement Mandatory Footer Pages for PhonePe Approval
+
+Add the following pages in the footer (visible on all pages):
+
+About Us
+
+Contact Us
+
+Terms & Conditions
+
+Privacy Policy
+
+Refund & Cancellation Policy
+
+These must be separate pages with proper routing and accessible from mobile and desktop.
+
+Update Business Details Everywhere
+
+Replace all previous address/contact details with:
+
+Business Name: TwinkleStar Gold & Diamonds
+Address:
+Flat No 103 My Adobe The Sirius,
+Suryodaya Colony, Bandlaguda Jagir,
+Rajendranagar, Hyderabad – 500086,
+Telangana, India
+
+Primary Phone (Customer Care & Helpline): 9592474849
+Alternate Phone: 8885492229
+Email: twinklestargd@gmail.com
+
+Website: www.twinklestargd.com
+
+Ensure the Contact Us page EXACTLY matches KYC/GST documents.
+
+✅ 2️⃣ COMPLETELY REWRITTEN PRIVACY POLICY (SAFE & ORIGINAL)
+
+Below is a fully rewritten version.
+It is NOT copied structure-wise from MMTC-PAMP.
+
+You can directly use this:
+
+Privacy Policy
+
+Effective Date: [Insert Date]
+
+TwinkleStar Gold & Diamonds ("we", "our", "us") values your trust and is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and safeguard your personal information when you visit or make a purchase from www.twinklestargd.com
+.
+
+By using our website, you agree to the terms outlined below.
+
+1. Information We Collect
+
+We may collect the following information:
+
+Full Name
+
+Contact Number
+
+Email Address
+
+Shipping & Billing Address
+
+Payment Information (processed securely via payment partners)
+
+Order History
+
+Device & Browser Information
+
+We do NOT store complete card details.
+
+2. How We Use Your Information
+
+We use your information to:
+
+Process and fulfill orders
+
+Provide customer support
+
+Send order confirmations and updates
+
+Improve website performance
+
+Prevent fraud and unauthorized transactions
+
+We do not sell your personal data to third parties.
+
+3. Cookies & Tracking
+
+Our website may use cookies to:
+
+Improve user experience
+
+Store cart information
+
+Analyze traffic behavior
+
+You can disable cookies through your browser settings.
+
+4. Information Sharing
+
+We may share your information only:
+
+With payment service providers
+
+With shipping/logistics partners
+
+When required by law
+
+All partners are required to maintain confidentiality.
+
+5. Data Security
+
+We implement industry-standard security measures to protect your personal data. However, no online transmission is 100% secure, and users provide information at their own risk.
+
+6. Your Rights
+
+You may:
+
+Request access to your data
+
+Request correction of incorrect information
+
+Request deletion of your account
+
+Contact us at twinklestargd@gmail.com
+ for such requests.
+
+7. Changes to Policy
+
+We may update this Privacy Policy periodically. Updates will be reflected on this page with a revised effective date.
+
+8. Contact Information
+
+TwinkleStar Gold & Diamonds
+Flat No 103 My Adobe The Sirius,
+Suryodaya Colony, Bandlaguda Jagir,
+Rajendranagar, Hyderabad – 500086, Telangana, India
+
+Phone: 9592474849
+Alternate: 8885492229
+Email: twinklestargd@gmail.com
+
+✅ 3️⃣ Refund & Cancellation Policy (Required Even If No Refund)
+
+You must include this page:
+
+Refund & Cancellation Policy
+
+All sales made on www.twinklestargd.com
+ are final.
+
+Due to the nature of precious metals and customized products, we do not offer refunds once the order is confirmed.
+
+Cancellation is allowed only before order processing begins.
+
+For any concerns, contact:
+9592474849
+twinklestargd@gmail.com
+
+⚠️ Important Legal Note
+
+You should NEVER:
+
+Slightly edit their policy sentence-by-sentence
+
+Keep their structure identical
+
+Keep legal wording in same format
+
+The rewritten one above is legally safer.

@@ -1,0 +1,174 @@
+Scope: Add a “You may also like” component, fix broken filters, add filter management in Admin, and audit/fix Admin dashboard issues.
+Important: Do NOT change the website’s theme, layout, fonts, colors, or animations — only functionality and missing components.
+
+1️⃣ “You may also like” Section (Product Details Page)
+
+Add a “You may also like” section below the Reviews section on the Product Full Details page.
+
+Requirements:
+
+Display products in a premium carousel (luxury style matching TwinkleStar).
+
+Fully responsive:
+
+Desktop: 3 items
+
+Tablet: 2 items
+
+Mobile: 1 item
+
+Smooth slide/fade transitions.
+
+Include product image, name, price, and quick CTA.
+
+Filtering logic (mandatory):
+
+Fetch related products dynamically based on:
+
+Same category
+
+Same purity
+
+Same occasion / tag
+
+Exclude the currently viewed product.
+
+If strict matches are unavailable, fall back gracefully (category → purity → popular products).
+
+2️⃣ Fix Filters in Products / Collections Page
+
+The existing filters are not working correctly.
+
+Fix requirements:
+
+Ensure filters work correctly for:
+
+Category
+
+Purity
+
+Occasion
+
+Price range
+
+Metal type
+
+Filters must update product list without page reload.
+
+Selected filters should persist while navigating.
+
+Ensure filter logic matches backend data fields.
+
+Show proper empty states if no products match.
+
+3️⃣ Admin → Filters Management Section
+
+Add a new admin section to manage filters globally.
+
+Admin Page: /admin/filters
+
+Admin capabilities:
+
+Add new filters
+
+Edit existing filters
+
+Delete filters
+
+Toggle filter visibility (active/inactive)
+
+Manage filter groups:
+
+Category
+
+Purity
+
+Occasion
+
+Metal Type
+
+Any future filters
+
+Behavior:
+
+All filters across the website (Admin + User side) must be driven from this source.
+
+Any change in admin filters must reflect:
+
+Products / Collections page
+
+Product creation/edit forms in Admin
+
+“You may also like” filtering logic
+
+No hardcoded filters anywhere in the frontend.
+
+4️⃣ Backend / Data Consistency
+
+Create a centralized filters table / collection.
+
+Products must reference filters by ID (not hardcoded text).
+
+APIs:
+
+GET /api/filters
+
+POST /api/admin/filters
+
+PUT /api/admin/filters/:id
+
+DELETE /api/admin/filters/:id
+
+Ensure backward compatibility for existing products (migrate if needed).
+
+5️⃣ Admin Dashboard Audit & Fixes
+
+Go through the entire Admin Dashboard and fix all existing issues, including but not limited to:
+
+Broken routes or pages
+
+Console errors
+
+Validation issues
+
+Forms not saving correctly
+
+Incorrect API calls
+
+UI states not updating after save/delete
+
+Permission leaks (admin-only pages visible to users)
+
+Missing error/success messages
+
+Do not add new UI unless required — focus on fixing issues.
+
+6️⃣ Constraints
+
+Do NOT change:
+
+Website theme
+
+Fonts
+
+Colors
+
+Layout
+
+Animations style
+
+All new components must visually match existing TwinkleStar premium design.
+
+All changes must be data-driven and scalable.
+
+✅ Final Outcome
+
+“You may also like” carousel works correctly and feels premium.
+
+Filters work reliably on Products / Collections page.
+
+Admin can fully manage filters.
+
+Filter changes reflect instantly across the website.
+
+Admin dashboard is stable, secure, and error-free.

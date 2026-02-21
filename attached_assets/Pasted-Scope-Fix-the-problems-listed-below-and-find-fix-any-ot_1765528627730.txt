@@ -1,0 +1,73 @@
+Scope: Fix the problems listed below and find & fix any other obvious issues. Do not change visual theme, typography, or layout—only fix behavior and small UI changes.
+
+Fix list (do these exactly)
+
+Remove Search from Home page
+
+Remove the search control from the home page header/top. Do not change header height or layout when removed (keep spacing consistent).
+
+Move the search control to the Products page header or keep it as a prominent control only on the Products page.
+
+Replace Home search with Profile (Login / Logout)
+
+Where the search was on the Home page, put the Profile control (Login / Logout).
+
+Profile must show Login when signed out and a small dropdown with Account / Orders / Logout when signed in.
+
+Keep exact visual style consistent with TwinkleStar (dark theme, silver accents).
+
+Add Quick View for products
+
+Add a Quick View button on product cards (desktop & tablet; visible on hover) that opens a modal with:
+
+Image gallery (first image + thumbnails)
+
+Short description, price, purity/weight, Add-to-Cart button
+
+Link to the full Product Detail page
+
+Modal must match existing product card/product page styling and be accessible (focus trap, ESC to close).
+
+Reset scroll to top on navigation
+
+Ensure every internal page navigation starts viewport at top of page.
+
+For SPA routers, implement scroll-to-top on route change (or use router-provided scrollBehavior). Example behavior: window.scrollTo({top:0,behavior:'instant' or 'auto'}).
+
+Do not change animations or transitions — only ensure starting position is top.
+
+Remove extra chat button on Product Viewing page
+
+Remove the redundant chat icon that appears in the product view page bottom area (the one overlapping/duplicating WhatsApp). Keep only the WhatsApp button as implemented.
+
+Ensure WhatsApp button remains functional and visible.
+
+Fix product images & videos editing issues
+
+Ensure admin product edit saves image/video order, replacements, deletes, and primary selection correctly and reflects on product page immediately.
+
+If media upload errors exist, show friendly inline error messages with reason (file type/size).
+
+Ensure product pages use the primary media in hero and show the media in correct order.
+
+General QA: find & fix other obvious bugs
+
+Run a quick end-to-end test covering:
+
+Home, Products list, Product detail, Add-to-cart, Cart, Checkout (login modal), Admin add/edit product, Admin media manager, Admin testimonials, Best Sellers, Rates.
+
+Fix any additional high-confidence issues found (console errors, 404s, broken links, accessibility regressions).
+
+Respect prefers-reduced-motion wherever animations are used.
+
+Acceptance criteria / deliverables
+
+All fixes deployed to dev branch or updated files pushed with a short commit message.
+
+Provide a fix-report.md listing:
+
+Each bug fixed (one-line), files changed, and one test step to verify.
+
+Provide example URLs to test (e.g., working product detail link) and 3 screenshots showing Quick View modal, Profile dropdown, and Product page with correct media order.
+
+No design or theme changes — only behavior fixes.

@@ -1,0 +1,166 @@
+Objective:
+Go through the entire website and admin dashboard, identify all functional issues listed below, and fix them properly.
+⚠️ Do NOT change the website theme, layout, fonts, colors, or visual identity.
+Only fix logic, broken features, UX bugs, and missing functionality.
+
+1️⃣ Carousel Issues (Desktop)
+
+Fix all carousels that are not working on desktop (Best Sellers, Testimonials, Related Products).
+
+Ensure:
+
+Smooth sliding
+
+Arrow navigation works
+
+Pagination dots work
+
+Responsive behavior across desktop/tablet/mobile
+
+No visual redesign.
+
+2️⃣ Admin Dashboard – Products & Testimonials (Critical)
+
+Products
+
+Fix admin product editing:
+
+Must be able to edit existing products
+
+Update images & videos
+
+Reorder media
+
+Replace / delete media
+
+Ensure edits reflect immediately on the frontend.
+
+Testimonials
+
+Fix admin testimonials:
+
+Must be able to add, edit, delete testimonials
+
+Fix any broken form submissions
+
+Ensure testimonials update on homepage instantly
+
+3️⃣ Product Details Page Fixes
+
+Remove hardcoded “24 reviews” text.
+
+Replace it with actual review count, dynamically updated when comments change.
+
+Remove hardcoded SKU.
+
+Replace SKU with a recommended dynamic field, such as:
+
+Product Code / Product ID / Purity Code (admin-driven).
+
+Fix Share button:
+
+Make it functional (copy link / native share API).
+
+Add a Back button at the top:
+
+Goes back to the previous page user came from (not a fixed route).
+
+4️⃣ Cart & Checkout Issues
+
+Fix cart logic:
+
+Remove all default cart items
+
+Cart must be empty by default
+
+Items appear only when user adds products
+
+Fix “Add to Cart”:
+
+Must work correctly
+
+No browser alert
+
+Show a premium, elegant confirmation popup/toast (luxury style, subtle animation).
+
+Fix “Buy Now”:
+
+If user is already logged in, do NOT ask to login again.
+
+Only show login prompt if user is not authenticated.
+
+After login, continue purchase flow automatically.
+
+5️⃣ Authentication Logic Fix
+
+Ensure login state persists properly.
+
+Prevent repeated login prompts after successful authentication.
+
+Validate user session before triggering login modal.
+
+6️⃣ Products vs Collections Pages Cleanup
+
+Products page and Collections page are currently duplicates.
+
+Remove the Products page completely.
+
+Keep Collections page as the primary product listing page.
+
+Remove unnecessary search icon from Products page.
+
+If needed:
+
+Enhance Collections page with better structure or filtering
+
+Keep everything aligned with brand theme & purpose
+
+7️⃣ Global QA & Bug Fix Pass
+
+Go through entire Admin Dashboard and fix:
+
+Broken routes
+
+Console errors
+
+Forms not saving
+
+State not updating after actions
+
+Permission leaks
+
+Go through entire User Website and fix:
+
+Broken buttons
+
+Dead links
+
+Incorrect navigation behavior
+
+Scroll issues
+
+Ensure all pages scroll to top on navigation.
+
+Constraints (Must Follow)
+
+❌ Do NOT redesign UI
+
+❌ Do NOT change theme
+
+❌ Do NOT change fonts/colors/layout
+
+✅ Only logic, behavior, UX fixes
+
+✅ Any new UI (toasts/popups) must match existing luxury theme
+
+Final Outcome
+
+Admin dashboard fully functional (products, testimonials, filters, media).
+
+Product pages clean, dynamic, and accurate.
+
+Cart & checkout smooth and premium.
+
+No duplicate pages.
+
+Website feels stable, polished, and production-ready.

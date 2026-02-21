@@ -1,0 +1,103 @@
+Replace the Hero section background and the “INDIA’S PUREST GOLD WITH 999.9+ PURITY” section background with new premium, luxury, brand-aligned visuals that perfectly match the TwinkleStar identity.
+
+⚠️ STRICT RULES
+
+Do NOT change:
+
+Layout
+
+Content structure
+
+Colors from the new brand kit (navy blue, metallic gold, silver highlights)
+
+Typography
+
+ONLY replace:
+
+Background visuals
+
+Background effects
+
+🌌 1️⃣ HERO SECTION BACKGROUND (MAIN LANDING)
+
+Replace current hero background with a luxury cinematic background such as:
+
+Style Requirements:
+
+Deep royal navy / midnight blue base
+
+Subtle gold light rays or soft glow streaks
+
+Soft sparkle particles (very minimal & classy)
+
+Smooth gradient depth (velvet feel)
+
+Slight parallax motion for premium feel
+
+Visual Inspiration (NOT exact copy):
+
+Luxury jewellery brand campaigns
+
+Dark royal backdrops with glowing gold accents
+
+Soft spotlight effect on center
+
+Must Feel:
+
+✨ High-end
+👑 Elegant
+💎 Premium jewellery showroom vibe
+
+🌟 2️⃣ “INDIA’S PUREST GOLD WITH 999.9+ PURITY” SECTION BACKGROUND
+
+Replace current background with a trust-building premium backdrop.
+
+Style Requirements:
+
+Options to blend:
+
+✔ Deep navy + gold gradient base
+✔ Soft metallic texture (subtle)
+✔ Gentle light reflection sweep
+✔ Premium glass glow feel
+
+No flat colors.
+
+🎥 3️⃣ Motion Enhancements (Very Subtle)
+
+Slow moving light gradient in background
+
+Soft sparkle fade in/out
+
+Gentle parallax scroll effect
+
+⚠️ Must be calm & elegant — not flashy
+
+📱 4️⃣ Responsiveness
+
+Desktop → full cinematic background
+
+Mobile → optimized cropped version (no heavy animation)
+
+🚫 Constraints
+
+❌ No stock-looking backgrounds
+❌ No bright flashy effects
+❌ No redesign of sections
+
+✅ Must look custom-crafted
+✅ Must match TwinkleStar luxury brand
+
+✅ Final Result
+
+Hero section should:
+
+• Instantly feel premium
+• Showcase luxury identity
+• Set high-end brand tone
+
+“India’s Purest” section should:
+
+• Feel trustworthy & refined
+• Complement hero visuals
+• Blend seamlessly with website theme

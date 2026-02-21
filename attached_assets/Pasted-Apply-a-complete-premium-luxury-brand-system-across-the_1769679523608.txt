@@ -1,0 +1,160 @@
+Apply a complete premium luxury brand system across the entire TwinkleStar website based on the new logo identity.
+
+⚠️ Keep all layouts, components, and functionality unchanged.
+Only update colors, gradients, UI styling, and animations.
+
+🎨 FULL BRAND COLOR PALETTE (HEX)
+Primary Backgrounds (Luxury Blues)
+
+Royal Navy: #0A1A2F
+
+Deep Velvet Blue: #0F2440
+
+Midnight Blue: #081426
+
+Metallic Gold Accents
+
+Rich Gold: #D4AF37
+
+Soft Champagne Gold: #E6C86E
+
+Deep Antique Gold: #B89A2E
+
+Diamond / Silver Highlights
+
+Diamond White: #F5F7FA
+
+Soft Silver: #DCE1E8
+
+Platinum Glow: #E9EDF2
+
+Subtle Shadows & Overlays
+
+Dark Overlay: rgba(8, 20, 38, 0.8)
+
+Gold Glow: rgba(212, 175, 55, 0.35)
+
+🌈 GRADIENT PRESETS (Use Everywhere)
+🔹 Hero Background Gradient
+linear-gradient(135deg, #081426, #0F2440, #0A1A2F)
+
+🔹 Gold Accent Gradient
+linear-gradient(135deg, #B89A2E, #E6C86E, #D4AF37)
+
+🔹 Card Premium Glow
+linear-gradient(180deg, rgba(212,175,55,0.15), rgba(212,175,55,0))
+
+🔹 Button Gold Shine
+linear-gradient(120deg, #B89A2E 0%, #E6C86E 50%, #D4AF37 100%)
+
+✨ GLOBAL UI APPLICATION
+
+Apply across:
+
+Backgrounds → luxury navy gradients
+
+Buttons → gold gradient style
+
+Headings → gold accent + white text
+
+Cards → deep blue with soft gold border glow
+
+Icons → gold & silver tones
+
+Dividers → thin gold lines
+
+Modals → dark blue glass feel
+
+🎯 BUTTON HOVER ANIMATION (Premium Style)
+Behavior:
+
+On hover:
+
+Slight lift (translateY -3px)
+
+Gold glow around button
+
+Gradient shifts slowly
+
+Soft shadow appears
+
+Motion:
+
+Ease: cubic-bezier(0.4, 0, 0.2, 1)
+
+Duration: 0.4s
+
+🌟 GOLD SHIMMER EFFECT (Luxury Highlight)
+
+Apply shimmer effect to:
+
+CTA buttons
+
+Hero text highlights
+
+Featured product borders
+
+Shimmer Behavior:
+
+Subtle moving light sweep left → right
+
+Very slow (3–5s loop)
+
+Low opacity (not flashy)
+
+Looks like reflected gold light
+
+🎬 ANIMATION SYSTEM (Site-wide)
+
+Section fade + slide up on scroll
+
+Smooth dropdown open/close
+
+Card hover lift
+
+Button shimmer hover
+
+Product glow highlight
+
+⚠ Respect prefers-reduced-motion
+
+📐 TYPOGRAPHY ENHANCEMENT
+
+Keep existing fonts
+
+Improve:
+
+Letter spacing for headings
+
+Strong contrast for gold titles
+
+Softer body text tone
+
+🚀 PERFORMANCE
+
+Optimize gradients (no heavy filters)
+
+GPU accelerated animations
+
+Lazy load heavy assets
+
+No layout shift
+
+❗ CONSTRAINTS
+
+❌ No layout redesign
+❌ No feature removal
+❌ No structure change
+
+✅ Only branding, UI polish & animations
+
+✅ FINAL GOAL
+
+Transform the website into:
+
+💎 Ultra-premium luxury brand
+🌌 Deep royal elegance
+✨ Gold refined highlights
+🎥 Smooth cinematic motion
+
+Fully consistent with the TwinkleStar logo identity.
